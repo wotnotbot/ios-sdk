@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WotNot Sample App</string>
+    <string name="account_id">Account ID</string>
+    <string name="bot_id">Bot ID</string>
+    <string name="account_key">Account Key</string>
+    <string name="visitor_key">Visitor Key</string>
+    <string name="initialize_sdk">Initialize SDK</string>
+    <string name="initializing">Initializing...</string>
+    <string name="sdk_initialized">SDK Initialized Successfully!</string>
+    <string name="sdk_init_failed">Failed to initialize SDK: %1$s</string>
+    <string name="please_fill_all_fields">Please fill all required fields</string>
+</resources>
+
+
