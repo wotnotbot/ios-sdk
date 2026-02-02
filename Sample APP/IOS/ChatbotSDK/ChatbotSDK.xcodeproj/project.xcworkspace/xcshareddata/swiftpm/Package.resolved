@@ -1,0 +1,15 @@
+{
+  "originHash" : "db5576d4db1aaf11f9dec4fdf49745fbc8776b8f7cd5c06a3c4cdc043c9b5a51",
+  "pins" : [
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/wotnotbot/ios-sdk",
+      "state" : {
+        "branch" : "main",
+        "revision" : "4ec0ec7226c2faf75049ec953f7b3bcd79399ae4"
+      }
+    }
+  ],
+  "version" : 3
+}
